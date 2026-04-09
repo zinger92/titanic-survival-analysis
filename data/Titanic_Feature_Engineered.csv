@@ -1,0 +1,892 @@
+PassengerId,is_survived,passenger_class,Gender,Age,age_group,SibSp,Parch,family_size,is_alone,Fare,fare_category,Embarked
+1,No,3rd,Male,22.0,Young Adult,1,0,2,False,7.25,Economy,Southampton
+2,Yes,1st,Female,38.0,Adult,1,0,2,False,71.2833,Luxury,Cherbourg
+3,Yes,3rd,Female,26.0,Young Adult,0,0,1,True,7.925,Basic,Southampton
+4,Yes,1st,Female,35.0,Adult,1,0,2,False,53.1,Luxury,Southampton
+5,No,3rd,Male,35.0,Adult,0,0,1,True,8.05,Basic,Southampton
+6,No,3rd,Male,,Unknown,0,0,1,True,8.4583,Basic,Queenstown
+7,No,1st,Male,54.0,Adult,0,0,1,True,51.8625,Luxury,Southampton
+8,No,3rd,Male,2.0,Child,3,1,5,False,21.075,Standard,Southampton
+9,Yes,3rd,Female,27.0,Young Adult,0,2,3,False,11.1333,Basic,Southampton
+10,Yes,2nd,Female,14.0,Teenager,1,0,2,False,30.0708,Premium,Cherbourg
+11,Yes,3rd,Female,4.0,Child,1,1,3,False,16.7,Standard,Southampton
+12,Yes,1st,Female,58.0,Adult,0,0,1,True,26.55,Premium,Southampton
+13,No,3rd,Male,20.0,Young Adult,0,0,1,True,8.05,Basic,Southampton
+14,No,3rd,Male,39.0,Adult,1,5,7,False,31.275,Premium,Southampton
+15,No,3rd,Female,14.0,Teenager,0,0,1,True,7.8542,Basic,Southampton
+16,Yes,2nd,Female,55.0,Adult,0,0,1,True,16.0,Standard,Southampton
+17,No,3rd,Male,2.0,Child,4,1,6,False,29.125,Premium,Queenstown
+18,Yes,2nd,Male,,Unknown,0,0,1,True,13.0,Basic,Southampton
+19,No,3rd,Female,31.0,Adult,1,0,2,False,18.0,Standard,Southampton
+20,Yes,3rd,Female,,Unknown,0,0,1,True,7.225,Economy,Cherbourg
+21,No,2nd,Male,35.0,Adult,0,0,1,True,26.0,Standard,Southampton
+22,Yes,2nd,Male,34.0,Adult,0,0,1,True,13.0,Basic,Southampton
+23,Yes,3rd,Female,15.0,Teenager,0,0,1,True,8.0292,Basic,Queenstown
+24,Yes,1st,Male,28.0,Young Adult,0,0,1,True,35.5,Premium,Southampton
+25,No,3rd,Female,8.0,Child,3,1,5,False,21.075,Standard,Southampton
+26,Yes,3rd,Female,38.0,Adult,1,5,7,False,31.3875,Premium,Southampton
+27,No,3rd,Male,,Unknown,0,0,1,True,7.225,Economy,Cherbourg
+28,No,1st,Male,19.0,Teenager,3,2,6,False,263.0,Ultra Luxury,Southampton
+29,Yes,3rd,Female,,Unknown,0,0,1,True,7.8792,Basic,Queenstown
+30,No,3rd,Male,,Unknown,0,0,1,True,7.8958,Basic,Southampton
+31,No,1st,Male,40.0,Adult,0,0,1,True,27.7208,Premium,Cherbourg
+32,Yes,1st,Female,,Unknown,1,0,2,False,146.5208,Luxury,Cherbourg
+33,Yes,3rd,Female,,Unknown,0,0,1,True,7.75,Economy,Queenstown
+34,No,2nd,Male,66.0,Senior,0,0,1,True,10.5,Basic,Southampton
+35,No,1st,Male,28.0,Young Adult,1,0,2,False,82.1708,Luxury,Cherbourg
+36,No,1st,Male,42.0,Adult,1,0,2,False,52.0,Luxury,Southampton
+37,Yes,3rd,Male,,Unknown,0,0,1,True,7.2292,Economy,Cherbourg
+38,No,3rd,Male,21.0,Young Adult,0,0,1,True,8.05,Basic,Southampton
+39,No,3rd,Female,18.0,Teenager,2,0,3,False,18.0,Standard,Southampton
+40,Yes,3rd,Female,14.0,Teenager,1,0,2,False,11.2417,Basic,Cherbourg
+41,No,3rd,Female,40.0,Adult,1,0,2,False,9.475,Basic,Southampton
+42,No,2nd,Female,27.0,Young Adult,1,0,2,False,21.0,Standard,Southampton
+43,No,3rd,Male,,Unknown,0,0,1,True,7.8958,Basic,Cherbourg
+44,Yes,2nd,Female,3.0,Child,1,2,4,False,41.5792,Luxury,Cherbourg
+45,Yes,3rd,Female,19.0,Teenager,0,0,1,True,7.8792,Basic,Queenstown
+46,No,3rd,Male,,Unknown,0,0,1,True,8.05,Basic,Southampton
+47,No,3rd,Male,,Unknown,1,0,2,False,15.5,Basic,Queenstown
+48,Yes,3rd,Female,,Unknown,0,0,1,True,7.75,Economy,Queenstown
+49,No,3rd,Male,,Unknown,2,0,3,False,21.6792,Standard,Cherbourg
+50,No,3rd,Female,18.0,Teenager,1,0,2,False,17.8,Standard,Southampton
+51,No,3rd,Male,7.0,Child,4,1,6,False,39.6875,Premium,Southampton
+52,No,3rd,Male,21.0,Young Adult,0,0,1,True,7.8,Basic,Southampton
+53,Yes,1st,Female,49.0,Adult,1,0,2,False,76.7292,Luxury,Cherbourg
+54,Yes,2nd,Female,29.0,Young Adult,1,0,2,False,26.0,Standard,Southampton
+55,No,1st,Male,65.0,Senior,0,1,2,False,61.9792,Luxury,Cherbourg
+56,Yes,1st,Male,,Unknown,0,0,1,True,35.5,Premium,Southampton
+57,Yes,2nd,Female,21.0,Young Adult,0,0,1,True,10.5,Basic,Southampton
+58,No,3rd,Male,28.5,Young Adult,0,0,1,True,7.2292,Economy,Cherbourg
+59,Yes,2nd,Female,5.0,Child,1,2,4,False,27.75,Premium,Southampton
+60,No,3rd,Male,11.0,Child,5,2,8,False,46.9,Luxury,Southampton
+61,No,3rd,Male,22.0,Young Adult,0,0,1,True,7.2292,Economy,Cherbourg
+62,Yes,1st,Female,38.0,Adult,0,0,1,True,80.0,Luxury,
+63,No,1st,Male,45.0,Adult,1,0,2,False,83.475,Luxury,Southampton
+64,No,3rd,Male,4.0,Child,3,2,6,False,27.9,Premium,Southampton
+65,No,1st,Male,,Unknown,0,0,1,True,27.7208,Premium,Cherbourg
+66,Yes,3rd,Male,,Unknown,1,1,3,False,15.2458,Basic,Cherbourg
+67,Yes,2nd,Female,29.0,Young Adult,0,0,1,True,10.5,Basic,Southampton
+68,No,3rd,Male,19.0,Teenager,0,0,1,True,8.1583,Basic,Southampton
+69,Yes,3rd,Female,17.0,Teenager,4,2,7,False,7.925,Basic,Southampton
+70,No,3rd,Male,26.0,Young Adult,2,0,3,False,8.6625,Basic,Southampton
+71,No,2nd,Male,32.0,Adult,0,0,1,True,10.5,Basic,Southampton
+72,No,3rd,Female,16.0,Teenager,5,2,8,False,46.9,Luxury,Southampton
+73,No,2nd,Male,21.0,Young Adult,0,0,1,True,73.5,Luxury,Southampton
+74,No,3rd,Male,26.0,Young Adult,1,0,2,False,14.4542,Basic,Cherbourg
+75,Yes,3rd,Male,32.0,Adult,0,0,1,True,56.4958,Luxury,Southampton
+76,No,3rd,Male,25.0,Young Adult,0,0,1,True,7.65,Economy,Southampton
+77,No,3rd,Male,,Unknown,0,0,1,True,7.8958,Basic,Southampton
+78,No,3rd,Male,,Unknown,0,0,1,True,8.05,Basic,Southampton
+79,Yes,2nd,Male,0.83,Baby,0,2,3,False,29.0,Premium,Southampton
+80,Yes,3rd,Female,30.0,Adult,0,0,1,True,12.475,Basic,Southampton
+81,No,3rd,Male,22.0,Young Adult,0,0,1,True,9.0,Basic,Southampton
+82,Yes,3rd,Male,29.0,Young Adult,0,0,1,True,9.5,Basic,Southampton
+83,Yes,3rd,Female,,Unknown,0,0,1,True,7.7875,Basic,Queenstown
+84,No,1st,Male,28.0,Young Adult,0,0,1,True,47.1,Luxury,Southampton
+85,Yes,2nd,Female,17.0,Teenager,0,0,1,True,10.5,Basic,Southampton
+86,Yes,3rd,Female,33.0,Adult,3,0,4,False,15.85,Standard,Southampton
+87,No,3rd,Male,16.0,Teenager,1,3,5,False,34.375,Premium,Southampton
+88,No,3rd,Male,,Unknown,0,0,1,True,8.05,Basic,Southampton
+89,Yes,1st,Female,23.0,Young Adult,3,2,6,False,263.0,Ultra Luxury,Southampton
+90,No,3rd,Male,24.0,Young Adult,0,0,1,True,8.05,Basic,Southampton
+91,No,3rd,Male,29.0,Young Adult,0,0,1,True,8.05,Basic,Southampton
+92,No,3rd,Male,20.0,Young Adult,0,0,1,True,7.8542,Basic,Southampton
+93,No,1st,Male,46.0,Adult,1,0,2,False,61.175,Luxury,Southampton
+94,No,3rd,Male,26.0,Young Adult,1,2,4,False,20.575,Standard,Southampton
+95,No,3rd,Male,59.0,Adult,0,0,1,True,7.25,Economy,Southampton
+96,No,3rd,Male,,Unknown,0,0,1,True,8.05,Basic,Southampton
+97,No,1st,Male,71.0,Senior,0,0,1,True,34.6542,Premium,Cherbourg
+98,Yes,1st,Male,23.0,Young Adult,0,1,2,False,63.3583,Luxury,Cherbourg
+99,Yes,2nd,Female,34.0,Adult,0,1,2,False,23.0,Standard,Southampton
+100,No,2nd,Male,34.0,Adult,1,0,2,False,26.0,Standard,Southampton
+101,No,3rd,Female,28.0,Young Adult,0,0,1,True,7.8958,Basic,Southampton
+102,No,3rd,Male,,Unknown,0,0,1,True,7.8958,Basic,Southampton
+103,No,1st,Male,21.0,Young Adult,0,1,2,False,77.2875,Luxury,Southampton
+104,No,3rd,Male,33.0,Adult,0,0,1,True,8.6542,Basic,Southampton
+105,No,3rd,Male,37.0,Adult,2,0,3,False,7.925,Basic,Southampton
+106,No,3rd,Male,28.0,Young Adult,0,0,1,True,7.8958,Basic,Southampton
+107,Yes,3rd,Female,21.0,Young Adult,0,0,1,True,7.65,Economy,Southampton
+108,Yes,3rd,Male,,Unknown,0,0,1,True,7.775,Basic,Southampton
+109,No,3rd,Male,38.0,Adult,0,0,1,True,7.8958,Basic,Southampton
+110,Yes,3rd,Female,,Unknown,1,0,2,False,24.15,Standard,Queenstown
+111,No,1st,Male,47.0,Adult,0,0,1,True,52.0,Luxury,Southampton
+112,No,3rd,Female,14.5,Teenager,1,0,2,False,14.4542,Basic,Cherbourg
+113,No,3rd,Male,22.0,Young Adult,0,0,1,True,8.05,Basic,Southampton
+114,No,3rd,Female,20.0,Young Adult,1,0,2,False,9.825,Basic,Southampton
+115,No,3rd,Female,17.0,Teenager,0,0,1,True,14.4583,Basic,Cherbourg
+116,No,3rd,Male,21.0,Young Adult,0,0,1,True,7.925,Basic,Southampton
+117,No,3rd,Male,70.5,Senior,0,0,1,True,7.75,Economy,Queenstown
+118,No,2nd,Male,29.0,Young Adult,1,0,2,False,21.0,Standard,Southampton
+119,No,1st,Male,24.0,Young Adult,0,1,2,False,247.5208,Ultra Luxury,Cherbourg
+120,No,3rd,Female,2.0,Child,4,2,7,False,31.275,Premium,Southampton
+121,No,2nd,Male,21.0,Young Adult,2,0,3,False,73.5,Luxury,Southampton
+122,No,3rd,Male,,Unknown,0,0,1,True,8.05,Basic,Southampton
+123,No,2nd,Male,32.5,Adult,1,0,2,False,30.0708,Premium,Cherbourg
+124,Yes,2nd,Female,32.5,Adult,0,0,1,True,13.0,Basic,Southampton
+125,No,1st,Male,54.0,Adult,0,1,2,False,77.2875,Luxury,Southampton
+126,Yes,3rd,Male,12.0,Teenager,1,0,2,False,11.2417,Basic,Cherbourg
+127,No,3rd,Male,,Unknown,0,0,1,True,7.75,Economy,Queenstown
+128,Yes,3rd,Male,24.0,Young Adult,0,0,1,True,7.1417,Economy,Southampton
+129,Yes,3rd,Female,,Unknown,1,1,3,False,22.3583,Standard,Cherbourg
+130,No,3rd,Male,45.0,Adult,0,0,1,True,6.975,Economy,Southampton
+131,No,3rd,Male,33.0,Adult,0,0,1,True,7.8958,Basic,Cherbourg
+132,No,3rd,Male,20.0,Young Adult,0,0,1,True,7.05,Economy,Southampton
+133,No,3rd,Female,47.0,Adult,1,0,2,False,14.5,Basic,Southampton
+134,Yes,2nd,Female,29.0,Young Adult,1,0,2,False,26.0,Standard,Southampton
+135,No,2nd,Male,25.0,Young Adult,0,0,1,True,13.0,Basic,Southampton
+136,No,2nd,Male,23.0,Young Adult,0,0,1,True,15.0458,Basic,Cherbourg
+137,Yes,1st,Female,19.0,Teenager,0,2,3,False,26.2833,Premium,Southampton
+138,No,1st,Male,37.0,Adult,1,0,2,False,53.1,Luxury,Southampton
+139,No,3rd,Male,16.0,Teenager,0,0,1,True,9.2167,Basic,Southampton
+140,No,1st,Male,24.0,Young Adult,0,0,1,True,79.2,Luxury,Cherbourg
+141,No,3rd,Female,,Unknown,0,2,3,False,15.2458,Basic,Cherbourg
+142,Yes,3rd,Female,22.0,Young Adult,0,0,1,True,7.75,Economy,Southampton
+143,Yes,3rd,Female,24.0,Young Adult,1,0,2,False,15.85,Standard,Southampton
+144,No,3rd,Male,19.0,Teenager,0,0,1,True,6.75,Economy,Queenstown
+145,No,2nd,Male,18.0,Teenager,0,0,1,True,11.5,Basic,Southampton
+146,No,2nd,Male,19.0,Teenager,1,1,3,False,36.75,Premium,Southampton
+147,Yes,3rd,Male,27.0,Young Adult,0,0,1,True,7.7958,Basic,Southampton
+148,No,3rd,Female,9.0,Child,2,2,5,False,34.375,Premium,Southampton
+149,No,2nd,Male,36.5,Adult,0,2,3,False,26.0,Standard,Southampton
+150,No,2nd,Male,42.0,Adult,0,0,1,True,13.0,Basic,Southampton
+151,No,2nd,Male,51.0,Adult,0,0,1,True,12.525,Basic,Southampton
+152,Yes,1st,Female,22.0,Young Adult,1,0,2,False,66.6,Luxury,Southampton
+153,No,3rd,Male,55.5,Adult,0,0,1,True,8.05,Basic,Southampton
+154,No,3rd,Male,40.5,Adult,0,2,3,False,14.5,Basic,Southampton
+155,No,3rd,Male,,Unknown,0,0,1,True,7.3125,Economy,Southampton
+156,No,1st,Male,51.0,Adult,0,1,2,False,61.3792,Luxury,Cherbourg
+157,Yes,3rd,Female,16.0,Teenager,0,0,1,True,7.7333,Economy,Queenstown
+158,No,3rd,Male,30.0,Adult,0,0,1,True,8.05,Basic,Southampton
+159,No,3rd,Male,,Unknown,0,0,1,True,8.6625,Basic,Southampton
+160,No,3rd,Male,,Unknown,8,2,11,False,69.55,Luxury,Southampton
+161,No,3rd,Male,44.0,Adult,0,1,2,False,16.1,Standard,Southampton
+162,Yes,2nd,Female,40.0,Adult,0,0,1,True,15.75,Standard,Southampton
+163,No,3rd,Male,26.0,Young Adult,0,0,1,True,7.775,Basic,Southampton
+164,No,3rd,Male,17.0,Teenager,0,0,1,True,8.6625,Basic,Southampton
+165,No,3rd,Male,1.0,Child,4,1,6,False,39.6875,Premium,Southampton
+166,Yes,3rd,Male,9.0,Child,0,2,3,False,20.525,Standard,Southampton
+167,Yes,1st,Female,,Unknown,0,1,2,False,55.0,Luxury,Southampton
+168,No,3rd,Female,45.0,Adult,1,4,6,False,27.9,Premium,Southampton
+169,No,1st,Male,,Unknown,0,0,1,True,25.925,Standard,Southampton
+170,No,3rd,Male,28.0,Young Adult,0,0,1,True,56.4958,Luxury,Southampton
+171,No,1st,Male,61.0,Senior,0,0,1,True,33.5,Premium,Southampton
+172,No,3rd,Male,4.0,Child,4,1,6,False,29.125,Premium,Queenstown
+173,Yes,3rd,Female,1.0,Child,1,1,3,False,11.1333,Basic,Southampton
+174,No,3rd,Male,21.0,Young Adult,0,0,1,True,7.925,Basic,Southampton
+175,No,1st,Male,56.0,Adult,0,0,1,True,30.6958,Premium,Cherbourg
+176,No,3rd,Male,18.0,Teenager,1,1,3,False,7.8542,Basic,Southampton
+177,No,3rd,Male,,Unknown,3,1,5,False,25.4667,Standard,Southampton
+178,No,1st,Female,50.0,Adult,0,0,1,True,28.7125,Premium,Cherbourg
+179,No,2nd,Male,30.0,Adult,0,0,1,True,13.0,Basic,Southampton
+180,No,3rd,Male,36.0,Adult,0,0,1,True,0.0,Economy,Southampton
+181,No,3rd,Female,,Unknown,8,2,11,False,69.55,Luxury,Southampton
+182,No,2nd,Male,,Unknown,0,0,1,True,15.05,Basic,Cherbourg
+183,No,3rd,Male,9.0,Child,4,2,7,False,31.3875,Premium,Southampton
+184,Yes,2nd,Male,1.0,Child,2,1,4,False,39.0,Premium,Southampton
+185,Yes,3rd,Female,4.0,Child,0,2,3,False,22.025,Standard,Southampton
+186,No,1st,Male,,Unknown,0,0,1,True,50.0,Luxury,Southampton
+187,Yes,3rd,Female,,Unknown,1,0,2,False,15.5,Basic,Queenstown
+188,Yes,1st,Male,45.0,Adult,0,0,1,True,26.55,Premium,Southampton
+189,No,3rd,Male,40.0,Adult,1,1,3,False,15.5,Basic,Queenstown
+190,No,3rd,Male,36.0,Adult,0,0,1,True,7.8958,Basic,Southampton
+191,Yes,2nd,Female,32.0,Adult,0,0,1,True,13.0,Basic,Southampton
+192,No,2nd,Male,19.0,Teenager,0,0,1,True,13.0,Basic,Southampton
+193,Yes,3rd,Female,19.0,Teenager,1,0,2,False,7.8542,Basic,Southampton
+194,Yes,2nd,Male,3.0,Child,1,1,3,False,26.0,Standard,Southampton
+195,Yes,1st,Female,44.0,Adult,0,0,1,True,27.7208,Premium,Cherbourg
+196,Yes,1st,Female,58.0,Adult,0,0,1,True,146.5208,Luxury,Cherbourg
+197,No,3rd,Male,,Unknown,0,0,1,True,7.75,Economy,Queenstown
+198,No,3rd,Male,42.0,Adult,0,1,2,False,8.4042,Basic,Southampton
+199,Yes,3rd,Female,,Unknown,0,0,1,True,7.75,Economy,Queenstown
+200,No,2nd,Female,24.0,Young Adult,0,0,1,True,13.0,Basic,Southampton
+201,No,3rd,Male,28.0,Young Adult,0,0,1,True,9.5,Basic,Southampton
+202,No,3rd,Male,,Unknown,8,2,11,False,69.55,Luxury,Southampton
+203,No,3rd,Male,34.0,Adult,0,0,1,True,6.4958,Economy,Southampton
+204,No,3rd,Male,45.5,Adult,0,0,1,True,7.225,Economy,Cherbourg
+205,Yes,3rd,Male,18.0,Teenager,0,0,1,True,8.05,Basic,Southampton
+206,No,3rd,Female,2.0,Child,0,1,2,False,10.4625,Basic,Southampton
+207,No,3rd,Male,32.0,Adult,1,0,2,False,15.85,Standard,Southampton
+208,Yes,3rd,Male,26.0,Young Adult,0,0,1,True,18.7875,Standard,Cherbourg
+209,Yes,3rd,Female,16.0,Teenager,0,0,1,True,7.75,Economy,Queenstown
+210,Yes,1st,Male,40.0,Adult,0,0,1,True,31.0,Premium,Cherbourg
+211,No,3rd,Male,24.0,Young Adult,0,0,1,True,7.05,Economy,Southampton
+212,Yes,2nd,Female,35.0,Adult,0,0,1,True,21.0,Standard,Southampton
+213,No,3rd,Male,22.0,Young Adult,0,0,1,True,7.25,Economy,Southampton
+214,No,2nd,Male,30.0,Adult,0,0,1,True,13.0,Basic,Southampton
+215,No,3rd,Male,,Unknown,1,0,2,False,7.75,Economy,Queenstown
+216,Yes,1st,Female,31.0,Adult,1,0,2,False,113.275,Luxury,Cherbourg
+217,Yes,3rd,Female,27.0,Young Adult,0,0,1,True,7.925,Basic,Southampton
+218,No,2nd,Male,42.0,Adult,1,0,2,False,27.0,Premium,Southampton
+219,Yes,1st,Female,32.0,Adult,0,0,1,True,76.2917,Luxury,Cherbourg
+220,No,2nd,Male,30.0,Adult,0,0,1,True,10.5,Basic,Southampton
+221,Yes,3rd,Male,16.0,Teenager,0,0,1,True,8.05,Basic,Southampton
+222,No,2nd,Male,27.0,Young Adult,0,0,1,True,13.0,Basic,Southampton
+223,No,3rd,Male,51.0,Adult,0,0,1,True,8.05,Basic,Southampton
+224,No,3rd,Male,,Unknown,0,0,1,True,7.8958,Basic,Southampton
+225,Yes,1st,Male,38.0,Adult,1,0,2,False,90.0,Luxury,Southampton
+226,No,3rd,Male,22.0,Young Adult,0,0,1,True,9.35,Basic,Southampton
+227,Yes,2nd,Male,19.0,Teenager,0,0,1,True,10.5,Basic,Southampton
+228,No,3rd,Male,20.5,Young Adult,0,0,1,True,7.25,Economy,Southampton
+229,No,2nd,Male,18.0,Teenager,0,0,1,True,13.0,Basic,Southampton
+230,No,3rd,Female,,Unknown,3,1,5,False,25.4667,Standard,Southampton
+231,Yes,1st,Female,35.0,Adult,1,0,2,False,83.475,Luxury,Southampton
+232,No,3rd,Male,29.0,Young Adult,0,0,1,True,7.775,Basic,Southampton
+233,No,2nd,Male,59.0,Adult,0,0,1,True,13.5,Basic,Southampton
+234,Yes,3rd,Female,5.0,Child,4,2,7,False,31.3875,Premium,Southampton
+235,No,2nd,Male,24.0,Young Adult,0,0,1,True,10.5,Basic,Southampton
+236,No,3rd,Female,,Unknown,0,0,1,True,7.55,Economy,Southampton
+237,No,2nd,Male,44.0,Adult,1,0,2,False,26.0,Standard,Southampton
+238,Yes,2nd,Female,8.0,Child,0,2,3,False,26.25,Premium,Southampton
+239,No,2nd,Male,19.0,Teenager,0,0,1,True,10.5,Basic,Southampton
+240,No,2nd,Male,33.0,Adult,0,0,1,True,12.275,Basic,Southampton
+241,No,3rd,Female,,Unknown,1,0,2,False,14.4542,Basic,Cherbourg
+242,Yes,3rd,Female,,Unknown,1,0,2,False,15.5,Basic,Queenstown
+243,No,2nd,Male,29.0,Young Adult,0,0,1,True,10.5,Basic,Southampton
+244,No,3rd,Male,22.0,Young Adult,0,0,1,True,7.125,Economy,Southampton
+245,No,3rd,Male,30.0,Adult,0,0,1,True,7.225,Economy,Cherbourg
+246,No,1st,Male,44.0,Adult,2,0,3,False,90.0,Luxury,Queenstown
+247,No,3rd,Female,25.0,Young Adult,0,0,1,True,7.775,Basic,Southampton
+248,Yes,2nd,Female,24.0,Young Adult,0,2,3,False,14.5,Basic,Southampton
+249,Yes,1st,Male,37.0,Adult,1,1,3,False,52.5542,Luxury,Southampton
+250,No,2nd,Male,54.0,Adult,1,0,2,False,26.0,Standard,Southampton
+251,No,3rd,Male,,Unknown,0,0,1,True,7.25,Economy,Southampton
+252,No,3rd,Female,29.0,Young Adult,1,1,3,False,10.4625,Basic,Southampton
+253,No,1st,Male,62.0,Senior,0,0,1,True,26.55,Premium,Southampton
+254,No,3rd,Male,30.0,Adult,1,0,2,False,16.1,Standard,Southampton
+255,No,3rd,Female,41.0,Adult,0,2,3,False,20.2125,Standard,Southampton
+256,Yes,3rd,Female,29.0,Young Adult,0,2,3,False,15.2458,Basic,Cherbourg
+257,Yes,1st,Female,,Unknown,0,0,1,True,79.2,Luxury,Cherbourg
+258,Yes,1st,Female,30.0,Adult,0,0,1,True,86.5,Luxury,Southampton
+259,Yes,1st,Female,35.0,Adult,0,0,1,True,512.3292,Ultra Luxury,Cherbourg
+260,Yes,2nd,Female,50.0,Adult,0,1,2,False,26.0,Standard,Southampton
+261,No,3rd,Male,,Unknown,0,0,1,True,7.75,Economy,Queenstown
+262,Yes,3rd,Male,3.0,Child,4,2,7,False,31.3875,Premium,Southampton
+263,No,1st,Male,52.0,Adult,1,1,3,False,79.65,Luxury,Southampton
+264,No,1st,Male,40.0,Adult,0,0,1,True,0.0,Economy,Southampton
+265,No,3rd,Female,,Unknown,0,0,1,True,7.75,Economy,Queenstown
+266,No,2nd,Male,36.0,Adult,0,0,1,True,10.5,Basic,Southampton
+267,No,3rd,Male,16.0,Teenager,4,1,6,False,39.6875,Premium,Southampton
+268,Yes,3rd,Male,25.0,Young Adult,1,0,2,False,7.775,Basic,Southampton
+269,Yes,1st,Female,58.0,Adult,0,1,2,False,153.4625,Luxury,Southampton
+270,Yes,1st,Female,35.0,Adult,0,0,1,True,135.6333,Luxury,Southampton
+271,No,1st,Male,,Unknown,0,0,1,True,31.0,Premium,Southampton
+272,Yes,3rd,Male,25.0,Young Adult,0,0,1,True,0.0,Economy,Southampton
+273,Yes,2nd,Female,41.0,Adult,0,1,2,False,19.5,Standard,Southampton
+274,No,1st,Male,37.0,Adult,0,1,2,False,29.7,Premium,Cherbourg
+275,Yes,3rd,Female,,Unknown,0,0,1,True,7.75,Economy,Queenstown
+276,Yes,1st,Female,63.0,Senior,1,0,2,False,77.9583,Luxury,Southampton
+277,No,3rd,Female,45.0,Adult,0,0,1,True,7.75,Economy,Southampton
+278,No,2nd,Male,,Unknown,0,0,1,True,0.0,Economy,Southampton
+279,No,3rd,Male,7.0,Child,4,1,6,False,29.125,Premium,Queenstown
+280,Yes,3rd,Female,35.0,Adult,1,1,3,False,20.25,Standard,Southampton
+281,No,3rd,Male,65.0,Senior,0,0,1,True,7.75,Economy,Queenstown
+282,No,3rd,Male,28.0,Young Adult,0,0,1,True,7.8542,Basic,Southampton
+283,No,3rd,Male,16.0,Teenager,0,0,1,True,9.5,Basic,Southampton
+284,Yes,3rd,Male,19.0,Teenager,0,0,1,True,8.05,Basic,Southampton
+285,No,1st,Male,,Unknown,0,0,1,True,26.0,Standard,Southampton
+286,No,3rd,Male,33.0,Adult,0,0,1,True,8.6625,Basic,Cherbourg
+287,Yes,3rd,Male,30.0,Adult,0,0,1,True,9.5,Basic,Southampton
+288,No,3rd,Male,22.0,Young Adult,0,0,1,True,7.8958,Basic,Southampton
+289,Yes,2nd,Male,42.0,Adult,0,0,1,True,13.0,Basic,Southampton
+290,Yes,3rd,Female,22.0,Young Adult,0,0,1,True,7.75,Economy,Queenstown
+291,Yes,1st,Female,26.0,Young Adult,0,0,1,True,78.85,Luxury,Southampton
+292,Yes,1st,Female,19.0,Teenager,1,0,2,False,91.0792,Luxury,Cherbourg
+293,No,2nd,Male,36.0,Adult,0,0,1,True,12.875,Basic,Cherbourg
+294,No,3rd,Female,24.0,Young Adult,0,0,1,True,8.85,Basic,Southampton
+295,No,3rd,Male,24.0,Young Adult,0,0,1,True,7.8958,Basic,Southampton
+296,No,1st,Male,,Unknown,0,0,1,True,27.7208,Premium,Cherbourg
+297,No,3rd,Male,23.5,Young Adult,0,0,1,True,7.2292,Economy,Cherbourg
+298,No,1st,Female,2.0,Child,1,2,4,False,151.55,Luxury,Southampton
+299,Yes,1st,Male,,Unknown,0,0,1,True,30.5,Premium,Southampton
+300,Yes,1st,Female,50.0,Adult,0,1,2,False,247.5208,Ultra Luxury,Cherbourg
+301,Yes,3rd,Female,,Unknown,0,0,1,True,7.75,Economy,Queenstown
+302,Yes,3rd,Male,,Unknown,2,0,3,False,23.25,Standard,Queenstown
+303,No,3rd,Male,19.0,Teenager,0,0,1,True,0.0,Economy,Southampton
+304,Yes,2nd,Female,,Unknown,0,0,1,True,12.35,Basic,Queenstown
+305,No,3rd,Male,,Unknown,0,0,1,True,8.05,Basic,Southampton
+306,Yes,1st,Male,0.92,Baby,1,2,4,False,151.55,Luxury,Southampton
+307,Yes,1st,Female,,Unknown,0,0,1,True,110.8833,Luxury,Cherbourg
+308,Yes,1st,Female,17.0,Teenager,1,0,2,False,108.9,Luxury,Cherbourg
+309,No,2nd,Male,30.0,Adult,1,0,2,False,24.0,Standard,Cherbourg
+310,Yes,1st,Female,30.0,Adult,0,0,1,True,56.9292,Luxury,Cherbourg
+311,Yes,1st,Female,24.0,Young Adult,0,0,1,True,83.1583,Luxury,Cherbourg
+312,Yes,1st,Female,18.0,Teenager,2,2,5,False,262.375,Ultra Luxury,Cherbourg
+313,No,2nd,Female,26.0,Young Adult,1,1,3,False,26.0,Standard,Southampton
+314,No,3rd,Male,28.0,Young Adult,0,0,1,True,7.8958,Basic,Southampton
+315,No,2nd,Male,43.0,Adult,1,1,3,False,26.25,Premium,Southampton
+316,Yes,3rd,Female,26.0,Young Adult,0,0,1,True,7.8542,Basic,Southampton
+317,Yes,2nd,Female,24.0,Young Adult,1,0,2,False,26.0,Standard,Southampton
+318,No,2nd,Male,54.0,Adult,0,0,1,True,14.0,Basic,Southampton
+319,Yes,1st,Female,31.0,Adult,0,2,3,False,164.8667,Luxury,Southampton
+320,Yes,1st,Female,40.0,Adult,1,1,3,False,134.5,Luxury,Cherbourg
+321,No,3rd,Male,22.0,Young Adult,0,0,1,True,7.25,Economy,Southampton
+322,No,3rd,Male,27.0,Young Adult,0,0,1,True,7.8958,Basic,Southampton
+323,Yes,2nd,Female,30.0,Adult,0,0,1,True,12.35,Basic,Queenstown
+324,Yes,2nd,Female,22.0,Young Adult,1,1,3,False,29.0,Premium,Southampton
+325,No,3rd,Male,,Unknown,8,2,11,False,69.55,Luxury,Southampton
+326,Yes,1st,Female,36.0,Adult,0,0,1,True,135.6333,Luxury,Cherbourg
+327,No,3rd,Male,61.0,Senior,0,0,1,True,6.2375,Economy,Southampton
+328,Yes,2nd,Female,36.0,Adult,0,0,1,True,13.0,Basic,Southampton
+329,Yes,3rd,Female,31.0,Adult,1,1,3,False,20.525,Standard,Southampton
+330,Yes,1st,Female,16.0,Teenager,0,1,2,False,57.9792,Luxury,Cherbourg
+331,Yes,3rd,Female,,Unknown,2,0,3,False,23.25,Standard,Queenstown
+332,No,1st,Male,45.5,Adult,0,0,1,True,28.5,Premium,Southampton
+333,No,1st,Male,38.0,Adult,0,1,2,False,153.4625,Luxury,Southampton
+334,No,3rd,Male,16.0,Teenager,2,0,3,False,18.0,Standard,Southampton
+335,Yes,1st,Female,,Unknown,1,0,2,False,133.65,Luxury,Southampton
+336,No,3rd,Male,,Unknown,0,0,1,True,7.8958,Basic,Southampton
+337,No,1st,Male,29.0,Young Adult,1,0,2,False,66.6,Luxury,Southampton
+338,Yes,1st,Female,41.0,Adult,0,0,1,True,134.5,Luxury,Cherbourg
+339,Yes,3rd,Male,45.0,Adult,0,0,1,True,8.05,Basic,Southampton
+340,No,1st,Male,45.0,Adult,0,0,1,True,35.5,Premium,Southampton
+341,Yes,2nd,Male,2.0,Child,1,1,3,False,26.0,Standard,Southampton
+342,Yes,1st,Female,24.0,Young Adult,3,2,6,False,263.0,Ultra Luxury,Southampton
+343,No,2nd,Male,28.0,Young Adult,0,0,1,True,13.0,Basic,Southampton
+344,No,2nd,Male,25.0,Young Adult,0,0,1,True,13.0,Basic,Southampton
+345,No,2nd,Male,36.0,Adult,0,0,1,True,13.0,Basic,Southampton
+346,Yes,2nd,Female,24.0,Young Adult,0,0,1,True,13.0,Basic,Southampton
+347,Yes,2nd,Female,40.0,Adult,0,0,1,True,13.0,Basic,Southampton
+348,Yes,3rd,Female,,Unknown,1,0,2,False,16.1,Standard,Southampton
+349,Yes,3rd,Male,3.0,Child,1,1,3,False,15.9,Standard,Southampton
+350,No,3rd,Male,42.0,Adult,0,0,1,True,8.6625,Basic,Southampton
+351,No,3rd,Male,23.0,Young Adult,0,0,1,True,9.225,Basic,Southampton
+352,No,1st,Male,,Unknown,0,0,1,True,35.0,Premium,Southampton
+353,No,3rd,Male,15.0,Teenager,1,1,3,False,7.2292,Economy,Cherbourg
+354,No,3rd,Male,25.0,Young Adult,1,0,2,False,17.8,Standard,Southampton
+355,No,3rd,Male,,Unknown,0,0,1,True,7.225,Economy,Cherbourg
+356,No,3rd,Male,28.0,Young Adult,0,0,1,True,9.5,Basic,Southampton
+357,Yes,1st,Female,22.0,Young Adult,0,1,2,False,55.0,Luxury,Southampton
+358,No,2nd,Female,38.0,Adult,0,0,1,True,13.0,Basic,Southampton
+359,Yes,3rd,Female,,Unknown,0,0,1,True,7.8792,Basic,Queenstown
+360,Yes,3rd,Female,,Unknown,0,0,1,True,7.8792,Basic,Queenstown
+361,No,3rd,Male,40.0,Adult,1,4,6,False,27.9,Premium,Southampton
+362,No,2nd,Male,29.0,Young Adult,1,0,2,False,27.7208,Premium,Cherbourg
+363,No,3rd,Female,45.0,Adult,0,1,2,False,14.4542,Basic,Cherbourg
+364,No,3rd,Male,35.0,Adult,0,0,1,True,7.05,Economy,Southampton
+365,No,3rd,Male,,Unknown,1,0,2,False,15.5,Basic,Queenstown
+366,No,3rd,Male,30.0,Adult,0,0,1,True,7.25,Economy,Southampton
+367,Yes,1st,Female,60.0,Senior,1,0,2,False,75.25,Luxury,Cherbourg
+368,Yes,3rd,Female,,Unknown,0,0,1,True,7.2292,Economy,Cherbourg
+369,Yes,3rd,Female,,Unknown,0,0,1,True,7.75,Economy,Queenstown
+370,Yes,1st,Female,24.0,Young Adult,0,0,1,True,69.3,Luxury,Cherbourg
+371,Yes,1st,Male,25.0,Young Adult,1,0,2,False,55.4417,Luxury,Cherbourg
+372,No,3rd,Male,18.0,Teenager,1,0,2,False,6.4958,Economy,Southampton
+373,No,3rd,Male,19.0,Teenager,0,0,1,True,8.05,Basic,Southampton
+374,No,1st,Male,22.0,Young Adult,0,0,1,True,135.6333,Luxury,Cherbourg
+375,No,3rd,Female,3.0,Child,3,1,5,False,21.075,Standard,Southampton
+376,Yes,1st,Female,,Unknown,1,0,2,False,82.1708,Luxury,Cherbourg
+377,Yes,3rd,Female,22.0,Young Adult,0,0,1,True,7.25,Economy,Southampton
+378,No,1st,Male,27.0,Young Adult,0,2,3,False,211.5,Ultra Luxury,Cherbourg
+379,No,3rd,Male,20.0,Young Adult,0,0,1,True,4.0125,Economy,Cherbourg
+380,No,3rd,Male,19.0,Teenager,0,0,1,True,7.775,Basic,Southampton
+381,Yes,1st,Female,42.0,Adult,0,0,1,True,227.525,Ultra Luxury,Cherbourg
+382,Yes,3rd,Female,1.0,Child,0,2,3,False,15.7417,Standard,Cherbourg
+383,No,3rd,Male,32.0,Adult,0,0,1,True,7.925,Basic,Southampton
+384,Yes,1st,Female,35.0,Adult,1,0,2,False,52.0,Luxury,Southampton
+385,No,3rd,Male,,Unknown,0,0,1,True,7.8958,Basic,Southampton
+386,No,2nd,Male,18.0,Teenager,0,0,1,True,73.5,Luxury,Southampton
+387,No,3rd,Male,1.0,Child,5,2,8,False,46.9,Luxury,Southampton
+388,Yes,2nd,Female,36.0,Adult,0,0,1,True,13.0,Basic,Southampton
+389,No,3rd,Male,,Unknown,0,0,1,True,7.7292,Economy,Queenstown
+390,Yes,2nd,Female,17.0,Teenager,0,0,1,True,12.0,Basic,Cherbourg
+391,Yes,1st,Male,36.0,Adult,1,2,4,False,120.0,Luxury,Southampton
+392,Yes,3rd,Male,21.0,Young Adult,0,0,1,True,7.7958,Basic,Southampton
+393,No,3rd,Male,28.0,Young Adult,2,0,3,False,7.925,Basic,Southampton
+394,Yes,1st,Female,23.0,Young Adult,1,0,2,False,113.275,Luxury,Cherbourg
+395,Yes,3rd,Female,24.0,Young Adult,0,2,3,False,16.7,Standard,Southampton
+396,No,3rd,Male,22.0,Young Adult,0,0,1,True,7.7958,Basic,Southampton
+397,No,3rd,Female,31.0,Adult,0,0,1,True,7.8542,Basic,Southampton
+398,No,2nd,Male,46.0,Adult,0,0,1,True,26.0,Standard,Southampton
+399,No,2nd,Male,23.0,Young Adult,0,0,1,True,10.5,Basic,Southampton
+400,Yes,2nd,Female,28.0,Young Adult,0,0,1,True,12.65,Basic,Southampton
+401,Yes,3rd,Male,39.0,Adult,0,0,1,True,7.925,Basic,Southampton
+402,No,3rd,Male,26.0,Young Adult,0,0,1,True,8.05,Basic,Southampton
+403,No,3rd,Female,21.0,Young Adult,1,0,2,False,9.825,Basic,Southampton
+404,No,3rd,Male,28.0,Young Adult,1,0,2,False,15.85,Standard,Southampton
+405,No,3rd,Female,20.0,Young Adult,0,0,1,True,8.6625,Basic,Southampton
+406,No,2nd,Male,34.0,Adult,1,0,2,False,21.0,Standard,Southampton
+407,No,3rd,Male,51.0,Adult,0,0,1,True,7.75,Economy,Southampton
+408,Yes,2nd,Male,3.0,Child,1,1,3,False,18.75,Standard,Southampton
+409,No,3rd,Male,21.0,Young Adult,0,0,1,True,7.775,Basic,Southampton
+410,No,3rd,Female,,Unknown,3,1,5,False,25.4667,Standard,Southampton
+411,No,3rd,Male,,Unknown,0,0,1,True,7.8958,Basic,Southampton
+412,No,3rd,Male,,Unknown,0,0,1,True,6.8583,Economy,Queenstown
+413,Yes,1st,Female,33.0,Adult,1,0,2,False,90.0,Luxury,Queenstown
+414,No,2nd,Male,,Unknown,0,0,1,True,0.0,Economy,Southampton
+415,Yes,3rd,Male,44.0,Adult,0,0,1,True,7.925,Basic,Southampton
+416,No,3rd,Female,,Unknown,0,0,1,True,8.05,Basic,Southampton
+417,Yes,2nd,Female,34.0,Adult,1,1,3,False,32.5,Premium,Southampton
+418,Yes,2nd,Female,18.0,Teenager,0,2,3,False,13.0,Basic,Southampton
+419,No,2nd,Male,30.0,Adult,0,0,1,True,13.0,Basic,Southampton
+420,No,3rd,Female,10.0,Child,0,2,3,False,24.15,Standard,Southampton
+421,No,3rd,Male,,Unknown,0,0,1,True,7.8958,Basic,Cherbourg
+422,No,3rd,Male,21.0,Young Adult,0,0,1,True,7.7333,Economy,Queenstown
+423,No,3rd,Male,29.0,Young Adult,0,0,1,True,7.875,Basic,Southampton
+424,No,3rd,Female,28.0,Young Adult,1,1,3,False,14.4,Basic,Southampton
+425,No,3rd,Male,18.0,Teenager,1,1,3,False,20.2125,Standard,Southampton
+426,No,3rd,Male,,Unknown,0,0,1,True,7.25,Economy,Southampton
+427,Yes,2nd,Female,28.0,Young Adult,1,0,2,False,26.0,Standard,Southampton
+428,Yes,2nd,Female,19.0,Teenager,0,0,1,True,26.0,Standard,Southampton
+429,No,3rd,Male,,Unknown,0,0,1,True,7.75,Economy,Queenstown
+430,Yes,3rd,Male,32.0,Adult,0,0,1,True,8.05,Basic,Southampton
+431,Yes,1st,Male,28.0,Young Adult,0,0,1,True,26.55,Premium,Southampton
+432,Yes,3rd,Female,,Unknown,1,0,2,False,16.1,Standard,Southampton
+433,Yes,2nd,Female,42.0,Adult,1,0,2,False,26.0,Standard,Southampton
+434,No,3rd,Male,17.0,Teenager,0,0,1,True,7.125,Economy,Southampton
+435,No,1st,Male,50.0,Adult,1,0,2,False,55.9,Luxury,Southampton
+436,Yes,1st,Female,14.0,Teenager,1,2,4,False,120.0,Luxury,Southampton
+437,No,3rd,Female,21.0,Young Adult,2,2,5,False,34.375,Premium,Southampton
+438,Yes,2nd,Female,24.0,Young Adult,2,3,6,False,18.75,Standard,Southampton
+439,No,1st,Male,64.0,Senior,1,4,6,False,263.0,Ultra Luxury,Southampton
+440,No,2nd,Male,31.0,Adult,0,0,1,True,10.5,Basic,Southampton
+441,Yes,2nd,Female,45.0,Adult,1,1,3,False,26.25,Premium,Southampton
+442,No,3rd,Male,20.0,Young Adult,0,0,1,True,9.5,Basic,Southampton
+443,No,3rd,Male,25.0,Young Adult,1,0,2,False,7.775,Basic,Southampton
+444,Yes,2nd,Female,28.0,Young Adult,0,0,1,True,13.0,Basic,Southampton
+445,Yes,3rd,Male,,Unknown,0,0,1,True,8.1125,Basic,Southampton
+446,Yes,1st,Male,4.0,Child,0,2,3,False,81.8583,Luxury,Southampton
+447,Yes,2nd,Female,13.0,Teenager,0,1,2,False,19.5,Standard,Southampton
+448,Yes,1st,Male,34.0,Adult,0,0,1,True,26.55,Premium,Southampton
+449,Yes,3rd,Female,5.0,Child,2,1,4,False,19.2583,Standard,Cherbourg
+450,Yes,1st,Male,52.0,Adult,0,0,1,True,30.5,Premium,Southampton
+451,No,2nd,Male,36.0,Adult,1,2,4,False,27.75,Premium,Southampton
+452,No,3rd,Male,,Unknown,1,0,2,False,19.9667,Standard,Southampton
+453,No,1st,Male,30.0,Adult,0,0,1,True,27.75,Premium,Cherbourg
+454,Yes,1st,Male,49.0,Adult,1,0,2,False,89.1042,Luxury,Cherbourg
+455,No,3rd,Male,,Unknown,0,0,1,True,8.05,Basic,Southampton
+456,Yes,3rd,Male,29.0,Young Adult,0,0,1,True,7.8958,Basic,Cherbourg
+457,No,1st,Male,65.0,Senior,0,0,1,True,26.55,Premium,Southampton
+458,Yes,1st,Female,,Unknown,1,0,2,False,51.8625,Luxury,Southampton
+459,Yes,2nd,Female,50.0,Adult,0,0,1,True,10.5,Basic,Southampton
+460,No,3rd,Male,,Unknown,0,0,1,True,7.75,Economy,Queenstown
+461,Yes,1st,Male,48.0,Adult,0,0,1,True,26.55,Premium,Southampton
+462,No,3rd,Male,34.0,Adult,0,0,1,True,8.05,Basic,Southampton
+463,No,1st,Male,47.0,Adult,0,0,1,True,38.5,Premium,Southampton
+464,No,2nd,Male,48.0,Adult,0,0,1,True,13.0,Basic,Southampton
+465,No,3rd,Male,,Unknown,0,0,1,True,8.05,Basic,Southampton
+466,No,3rd,Male,38.0,Adult,0,0,1,True,7.05,Economy,Southampton
+467,No,2nd,Male,,Unknown,0,0,1,True,0.0,Economy,Southampton
+468,No,1st,Male,56.0,Adult,0,0,1,True,26.55,Premium,Southampton
+469,No,3rd,Male,,Unknown,0,0,1,True,7.725,Economy,Queenstown
+470,Yes,3rd,Female,0.75,Baby,2,1,4,False,19.2583,Standard,Cherbourg
+471,No,3rd,Male,,Unknown,0,0,1,True,7.25,Economy,Southampton
+472,No,3rd,Male,38.0,Adult,0,0,1,True,8.6625,Basic,Southampton
+473,Yes,2nd,Female,33.0,Adult,1,2,4,False,27.75,Premium,Southampton
+474,Yes,2nd,Female,23.0,Young Adult,0,0,1,True,13.7917,Basic,Cherbourg
+475,No,3rd,Female,22.0,Young Adult,0,0,1,True,9.8375,Basic,Southampton
+476,No,1st,Male,,Unknown,0,0,1,True,52.0,Luxury,Southampton
+477,No,2nd,Male,34.0,Adult,1,0,2,False,21.0,Standard,Southampton
+478,No,3rd,Male,29.0,Young Adult,1,0,2,False,7.0458,Economy,Southampton
+479,No,3rd,Male,22.0,Young Adult,0,0,1,True,7.5208,Economy,Southampton
+480,Yes,3rd,Female,2.0,Child,0,1,2,False,12.2875,Basic,Southampton
+481,No,3rd,Male,9.0,Child,5,2,8,False,46.9,Luxury,Southampton
+482,No,2nd,Male,,Unknown,0,0,1,True,0.0,Economy,Southampton
+483,No,3rd,Male,50.0,Adult,0,0,1,True,8.05,Basic,Southampton
+484,Yes,3rd,Female,63.0,Senior,0,0,1,True,9.5875,Basic,Southampton
+485,Yes,1st,Male,25.0,Young Adult,1,0,2,False,91.0792,Luxury,Cherbourg
+486,No,3rd,Female,,Unknown,3,1,5,False,25.4667,Standard,Southampton
+487,Yes,1st,Female,35.0,Adult,1,0,2,False,90.0,Luxury,Southampton
+488,No,1st,Male,58.0,Adult,0,0,1,True,29.7,Premium,Cherbourg
+489,No,3rd,Male,30.0,Adult,0,0,1,True,8.05,Basic,Southampton
+490,Yes,3rd,Male,9.0,Child,1,1,3,False,15.9,Standard,Southampton
+491,No,3rd,Male,,Unknown,1,0,2,False,19.9667,Standard,Southampton
+492,No,3rd,Male,21.0,Young Adult,0,0,1,True,7.25,Economy,Southampton
+493,No,1st,Male,55.0,Adult,0,0,1,True,30.5,Premium,Southampton
+494,No,1st,Male,71.0,Senior,0,0,1,True,49.5042,Luxury,Cherbourg
+495,No,3rd,Male,21.0,Young Adult,0,0,1,True,8.05,Basic,Southampton
+496,No,3rd,Male,,Unknown,0,0,1,True,14.4583,Basic,Cherbourg
+497,Yes,1st,Female,54.0,Adult,1,0,2,False,78.2667,Luxury,Cherbourg
+498,No,3rd,Male,,Unknown,0,0,1,True,15.1,Basic,Southampton
+499,No,1st,Female,25.0,Young Adult,1,2,4,False,151.55,Luxury,Southampton
+500,No,3rd,Male,24.0,Young Adult,0,0,1,True,7.7958,Basic,Southampton
+501,No,3rd,Male,17.0,Teenager,0,0,1,True,8.6625,Basic,Southampton
+502,No,3rd,Female,21.0,Young Adult,0,0,1,True,7.75,Economy,Queenstown
+503,No,3rd,Female,,Unknown,0,0,1,True,7.6292,Economy,Queenstown
+504,No,3rd,Female,37.0,Adult,0,0,1,True,9.5875,Basic,Southampton
+505,Yes,1st,Female,16.0,Teenager,0,0,1,True,86.5,Luxury,Southampton
+506,No,1st,Male,18.0,Teenager,1,0,2,False,108.9,Luxury,Cherbourg
+507,Yes,2nd,Female,33.0,Adult,0,2,3,False,26.0,Standard,Southampton
+508,Yes,1st,Male,,Unknown,0,0,1,True,26.55,Premium,Southampton
+509,No,3rd,Male,28.0,Young Adult,0,0,1,True,22.525,Standard,Southampton
+510,Yes,3rd,Male,26.0,Young Adult,0,0,1,True,56.4958,Luxury,Southampton
+511,Yes,3rd,Male,29.0,Young Adult,0,0,1,True,7.75,Economy,Queenstown
+512,No,3rd,Male,,Unknown,0,0,1,True,8.05,Basic,Southampton
+513,Yes,1st,Male,36.0,Adult,0,0,1,True,26.2875,Premium,Southampton
+514,Yes,1st,Female,54.0,Adult,1,0,2,False,59.4,Luxury,Cherbourg
+515,No,3rd,Male,24.0,Young Adult,0,0,1,True,7.4958,Economy,Southampton
+516,No,1st,Male,47.0,Adult,0,0,1,True,34.0208,Premium,Southampton
+517,Yes,2nd,Female,34.0,Adult,0,0,1,True,10.5,Basic,Southampton
+518,No,3rd,Male,,Unknown,0,0,1,True,24.15,Standard,Queenstown
+519,Yes,2nd,Female,36.0,Adult,1,0,2,False,26.0,Standard,Southampton
+520,No,3rd,Male,32.0,Adult,0,0,1,True,7.8958,Basic,Southampton
+521,Yes,1st,Female,30.0,Adult,0,0,1,True,93.5,Luxury,Southampton
+522,No,3rd,Male,22.0,Young Adult,0,0,1,True,7.8958,Basic,Southampton
+523,No,3rd,Male,,Unknown,0,0,1,True,7.225,Economy,Cherbourg
+524,Yes,1st,Female,44.0,Adult,0,1,2,False,57.9792,Luxury,Cherbourg
+525,No,3rd,Male,,Unknown,0,0,1,True,7.2292,Economy,Cherbourg
+526,No,3rd,Male,40.5,Adult,0,0,1,True,7.75,Economy,Queenstown
+527,Yes,2nd,Female,50.0,Adult,0,0,1,True,10.5,Basic,Southampton
+528,No,1st,Male,,Unknown,0,0,1,True,221.7792,Ultra Luxury,Southampton
+529,No,3rd,Male,39.0,Adult,0,0,1,True,7.925,Basic,Southampton
+530,No,2nd,Male,23.0,Young Adult,2,1,4,False,11.5,Basic,Southampton
+531,Yes,2nd,Female,2.0,Child,1,1,3,False,26.0,Standard,Southampton
+532,No,3rd,Male,,Unknown,0,0,1,True,7.2292,Economy,Cherbourg
+533,No,3rd,Male,17.0,Teenager,1,1,3,False,7.2292,Economy,Cherbourg
+534,Yes,3rd,Female,,Unknown,0,2,3,False,22.3583,Standard,Cherbourg
+535,No,3rd,Female,30.0,Adult,0,0,1,True,8.6625,Basic,Southampton
+536,Yes,2nd,Female,7.0,Child,0,2,3,False,26.25,Premium,Southampton
+537,No,1st,Male,45.0,Adult,0,0,1,True,26.55,Premium,Southampton
+538,Yes,1st,Female,30.0,Adult,0,0,1,True,106.425,Luxury,Cherbourg
+539,No,3rd,Male,,Unknown,0,0,1,True,14.5,Basic,Southampton
+540,Yes,1st,Female,22.0,Young Adult,0,2,3,False,49.5,Luxury,Cherbourg
+541,Yes,1st,Female,36.0,Adult,0,2,3,False,71.0,Luxury,Southampton
+542,No,3rd,Female,9.0,Child,4,2,7,False,31.275,Premium,Southampton
+543,No,3rd,Female,11.0,Child,4,2,7,False,31.275,Premium,Southampton
+544,Yes,2nd,Male,32.0,Adult,1,0,2,False,26.0,Standard,Southampton
+545,No,1st,Male,50.0,Adult,1,0,2,False,106.425,Luxury,Cherbourg
+546,No,1st,Male,64.0,Senior,0,0,1,True,26.0,Standard,Southampton
+547,Yes,2nd,Female,19.0,Teenager,1,0,2,False,26.0,Standard,Southampton
+548,Yes,2nd,Male,,Unknown,0,0,1,True,13.8625,Basic,Cherbourg
+549,No,3rd,Male,33.0,Adult,1,1,3,False,20.525,Standard,Southampton
+550,Yes,2nd,Male,8.0,Child,1,1,3,False,36.75,Premium,Southampton
+551,Yes,1st,Male,17.0,Teenager,0,2,3,False,110.8833,Luxury,Cherbourg
+552,No,2nd,Male,27.0,Young Adult,0,0,1,True,26.0,Standard,Southampton
+553,No,3rd,Male,,Unknown,0,0,1,True,7.8292,Basic,Queenstown
+554,Yes,3rd,Male,22.0,Young Adult,0,0,1,True,7.225,Economy,Cherbourg
+555,Yes,3rd,Female,22.0,Young Adult,0,0,1,True,7.775,Basic,Southampton
+556,No,1st,Male,62.0,Senior,0,0,1,True,26.55,Premium,Southampton
+557,Yes,1st,Female,48.0,Adult,1,0,2,False,39.6,Premium,Cherbourg
+558,No,1st,Male,,Unknown,0,0,1,True,227.525,Ultra Luxury,Cherbourg
+559,Yes,1st,Female,39.0,Adult,1,1,3,False,79.65,Luxury,Southampton
+560,Yes,3rd,Female,36.0,Adult,1,0,2,False,17.4,Standard,Southampton
+561,No,3rd,Male,,Unknown,0,0,1,True,7.75,Economy,Queenstown
+562,No,3rd,Male,40.0,Adult,0,0,1,True,7.8958,Basic,Southampton
+563,No,2nd,Male,28.0,Young Adult,0,0,1,True,13.5,Basic,Southampton
+564,No,3rd,Male,,Unknown,0,0,1,True,8.05,Basic,Southampton
+565,No,3rd,Female,,Unknown,0,0,1,True,8.05,Basic,Southampton
+566,No,3rd,Male,24.0,Young Adult,2,0,3,False,24.15,Standard,Southampton
+567,No,3rd,Male,19.0,Teenager,0,0,1,True,7.8958,Basic,Southampton
+568,No,3rd,Female,29.0,Young Adult,0,4,5,False,21.075,Standard,Southampton
+569,No,3rd,Male,,Unknown,0,0,1,True,7.2292,Economy,Cherbourg
+570,Yes,3rd,Male,32.0,Adult,0,0,1,True,7.8542,Basic,Southampton
+571,Yes,2nd,Male,62.0,Senior,0,0,1,True,10.5,Basic,Southampton
+572,Yes,1st,Female,53.0,Adult,2,0,3,False,51.4792,Luxury,Southampton
+573,Yes,1st,Male,36.0,Adult,0,0,1,True,26.3875,Premium,Southampton
+574,Yes,3rd,Female,,Unknown,0,0,1,True,7.75,Economy,Queenstown
+575,No,3rd,Male,16.0,Teenager,0,0,1,True,8.05,Basic,Southampton
+576,No,3rd,Male,19.0,Teenager,0,0,1,True,14.5,Basic,Southampton
+577,Yes,2nd,Female,34.0,Adult,0,0,1,True,13.0,Basic,Southampton
+578,Yes,1st,Female,39.0,Adult,1,0,2,False,55.9,Luxury,Southampton
+579,No,3rd,Female,,Unknown,1,0,2,False,14.4583,Basic,Cherbourg
+580,Yes,3rd,Male,32.0,Adult,0,0,1,True,7.925,Basic,Southampton
+581,Yes,2nd,Female,25.0,Young Adult,1,1,3,False,30.0,Premium,Southampton
+582,Yes,1st,Female,39.0,Adult,1,1,3,False,110.8833,Luxury,Cherbourg
+583,No,2nd,Male,54.0,Adult,0,0,1,True,26.0,Standard,Southampton
+584,No,1st,Male,36.0,Adult,0,0,1,True,40.125,Luxury,Cherbourg
+585,No,3rd,Male,,Unknown,0,0,1,True,8.7125,Basic,Cherbourg
+586,Yes,1st,Female,18.0,Teenager,0,2,3,False,79.65,Luxury,Southampton
+587,No,2nd,Male,47.0,Adult,0,0,1,True,15.0,Basic,Southampton
+588,Yes,1st,Male,60.0,Senior,1,1,3,False,79.2,Luxury,Cherbourg
+589,No,3rd,Male,22.0,Young Adult,0,0,1,True,8.05,Basic,Southampton
+590,No,3rd,Male,,Unknown,0,0,1,True,8.05,Basic,Southampton
+591,No,3rd,Male,35.0,Adult,0,0,1,True,7.125,Economy,Southampton
+592,Yes,1st,Female,52.0,Adult,1,0,2,False,78.2667,Luxury,Cherbourg
+593,No,3rd,Male,47.0,Adult,0,0,1,True,7.25,Economy,Southampton
+594,No,3rd,Female,,Unknown,0,2,3,False,7.75,Economy,Queenstown
+595,No,2nd,Male,37.0,Adult,1,0,2,False,26.0,Standard,Southampton
+596,No,3rd,Male,36.0,Adult,1,1,3,False,24.15,Standard,Southampton
+597,Yes,2nd,Female,,Unknown,0,0,1,True,33.0,Premium,Southampton
+598,No,3rd,Male,49.0,Adult,0,0,1,True,0.0,Economy,Southampton
+599,No,3rd,Male,,Unknown,0,0,1,True,7.225,Economy,Cherbourg
+600,Yes,1st,Male,49.0,Adult,1,0,2,False,56.9292,Luxury,Cherbourg
+601,Yes,2nd,Female,24.0,Young Adult,2,1,4,False,27.0,Premium,Southampton
+602,No,3rd,Male,,Unknown,0,0,1,True,7.8958,Basic,Southampton
+603,No,1st,Male,,Unknown,0,0,1,True,42.4,Luxury,Southampton
+604,No,3rd,Male,44.0,Adult,0,0,1,True,8.05,Basic,Southampton
+605,Yes,1st,Male,35.0,Adult,0,0,1,True,26.55,Premium,Cherbourg
+606,No,3rd,Male,36.0,Adult,1,0,2,False,15.55,Standard,Southampton
+607,No,3rd,Male,30.0,Adult,0,0,1,True,7.8958,Basic,Southampton
+608,Yes,1st,Male,27.0,Young Adult,0,0,1,True,30.5,Premium,Southampton
+609,Yes,2nd,Female,22.0,Young Adult,1,2,4,False,41.5792,Luxury,Cherbourg
+610,Yes,1st,Female,40.0,Adult,0,0,1,True,153.4625,Luxury,Southampton
+611,No,3rd,Female,39.0,Adult,1,5,7,False,31.275,Premium,Southampton
+612,No,3rd,Male,,Unknown,0,0,1,True,7.05,Economy,Southampton
+613,Yes,3rd,Female,,Unknown,1,0,2,False,15.5,Basic,Queenstown
+614,No,3rd,Male,,Unknown,0,0,1,True,7.75,Economy,Queenstown
+615,No,3rd,Male,35.0,Adult,0,0,1,True,8.05,Basic,Southampton
+616,Yes,2nd,Female,24.0,Young Adult,1,2,4,False,65.0,Luxury,Southampton
+617,No,3rd,Male,34.0,Adult,1,1,3,False,14.4,Basic,Southampton
+618,No,3rd,Female,26.0,Young Adult,1,0,2,False,16.1,Standard,Southampton
+619,Yes,2nd,Female,4.0,Child,2,1,4,False,39.0,Premium,Southampton
+620,No,2nd,Male,26.0,Young Adult,0,0,1,True,10.5,Basic,Southampton
+621,No,3rd,Male,27.0,Young Adult,1,0,2,False,14.4542,Basic,Cherbourg
+622,Yes,1st,Male,42.0,Adult,1,0,2,False,52.5542,Luxury,Southampton
+623,Yes,3rd,Male,20.0,Young Adult,1,1,3,False,15.7417,Standard,Cherbourg
+624,No,3rd,Male,21.0,Young Adult,0,0,1,True,7.8542,Basic,Southampton
+625,No,3rd,Male,21.0,Young Adult,0,0,1,True,16.1,Standard,Southampton
+626,No,1st,Male,61.0,Senior,0,0,1,True,32.3208,Premium,Southampton
+627,No,2nd,Male,57.0,Adult,0,0,1,True,12.35,Basic,Queenstown
+628,Yes,1st,Female,21.0,Young Adult,0,0,1,True,77.9583,Luxury,Southampton
+629,No,3rd,Male,26.0,Young Adult,0,0,1,True,7.8958,Basic,Southampton
+630,No,3rd,Male,,Unknown,0,0,1,True,7.7333,Economy,Queenstown
+631,Yes,1st,Male,80.0,Senior,0,0,1,True,30.0,Premium,Southampton
+632,No,3rd,Male,51.0,Adult,0,0,1,True,7.0542,Economy,Southampton
+633,Yes,1st,Male,32.0,Adult,0,0,1,True,30.5,Premium,Cherbourg
+634,No,1st,Male,,Unknown,0,0,1,True,0.0,Economy,Southampton
+635,No,3rd,Female,9.0,Child,3,2,6,False,27.9,Premium,Southampton
+636,Yes,2nd,Female,28.0,Young Adult,0,0,1,True,13.0,Basic,Southampton
+637,No,3rd,Male,32.0,Adult,0,0,1,True,7.925,Basic,Southampton
+638,No,2nd,Male,31.0,Adult,1,1,3,False,26.25,Premium,Southampton
+639,No,3rd,Female,41.0,Adult,0,5,6,False,39.6875,Premium,Southampton
+640,No,3rd,Male,,Unknown,1,0,2,False,16.1,Standard,Southampton
+641,No,3rd,Male,20.0,Young Adult,0,0,1,True,7.8542,Basic,Southampton
+642,Yes,1st,Female,24.0,Young Adult,0,0,1,True,69.3,Luxury,Cherbourg
+643,No,3rd,Female,2.0,Child,3,2,6,False,27.9,Premium,Southampton
+644,Yes,3rd,Male,,Unknown,0,0,1,True,56.4958,Luxury,Southampton
+645,Yes,3rd,Female,0.75,Baby,2,1,4,False,19.2583,Standard,Cherbourg
+646,Yes,1st,Male,48.0,Adult,1,0,2,False,76.7292,Luxury,Cherbourg
+647,No,3rd,Male,19.0,Teenager,0,0,1,True,7.8958,Basic,Southampton
+648,Yes,1st,Male,56.0,Adult,0,0,1,True,35.5,Premium,Cherbourg
+649,No,3rd,Male,,Unknown,0,0,1,True,7.55,Economy,Southampton
+650,Yes,3rd,Female,23.0,Young Adult,0,0,1,True,7.55,Economy,Southampton
+651,No,3rd,Male,,Unknown,0,0,1,True,7.8958,Basic,Southampton
+652,Yes,2nd,Female,18.0,Teenager,0,1,2,False,23.0,Standard,Southampton
+653,No,3rd,Male,21.0,Young Adult,0,0,1,True,8.4333,Basic,Southampton
+654,Yes,3rd,Female,,Unknown,0,0,1,True,7.8292,Basic,Queenstown
+655,No,3rd,Female,18.0,Teenager,0,0,1,True,6.75,Economy,Queenstown
+656,No,2nd,Male,24.0,Young Adult,2,0,3,False,73.5,Luxury,Southampton
+657,No,3rd,Male,,Unknown,0,0,1,True,7.8958,Basic,Southampton
+658,No,3rd,Female,32.0,Adult,1,1,3,False,15.5,Basic,Queenstown
+659,No,2nd,Male,23.0,Young Adult,0,0,1,True,13.0,Basic,Southampton
+660,No,1st,Male,58.0,Adult,0,2,3,False,113.275,Luxury,Cherbourg
+661,Yes,1st,Male,50.0,Adult,2,0,3,False,133.65,Luxury,Southampton
+662,No,3rd,Male,40.0,Adult,0,0,1,True,7.225,Economy,Cherbourg
+663,No,1st,Male,47.0,Adult,0,0,1,True,25.5875,Standard,Southampton
+664,No,3rd,Male,36.0,Adult,0,0,1,True,7.4958,Economy,Southampton
+665,Yes,3rd,Male,20.0,Young Adult,1,0,2,False,7.925,Basic,Southampton
+666,No,2nd,Male,32.0,Adult,2,0,3,False,73.5,Luxury,Southampton
+667,No,2nd,Male,25.0,Young Adult,0,0,1,True,13.0,Basic,Southampton
+668,No,3rd,Male,,Unknown,0,0,1,True,7.775,Basic,Southampton
+669,No,3rd,Male,43.0,Adult,0,0,1,True,8.05,Basic,Southampton
+670,Yes,1st,Female,,Unknown,1,0,2,False,52.0,Luxury,Southampton
+671,Yes,2nd,Female,40.0,Adult,1,1,3,False,39.0,Premium,Southampton
+672,No,1st,Male,31.0,Adult,1,0,2,False,52.0,Luxury,Southampton
+673,No,2nd,Male,70.0,Senior,0,0,1,True,10.5,Basic,Southampton
+674,Yes,2nd,Male,31.0,Adult,0,0,1,True,13.0,Basic,Southampton
+675,No,2nd,Male,,Unknown,0,0,1,True,0.0,Economy,Southampton
+676,No,3rd,Male,18.0,Teenager,0,0,1,True,7.775,Basic,Southampton
+677,No,3rd,Male,24.5,Young Adult,0,0,1,True,8.05,Basic,Southampton
+678,Yes,3rd,Female,18.0,Teenager,0,0,1,True,9.8417,Basic,Southampton
+679,No,3rd,Female,43.0,Adult,1,6,8,False,46.9,Luxury,Southampton
+680,Yes,1st,Male,36.0,Adult,0,1,2,False,512.3292,Ultra Luxury,Cherbourg
+681,No,3rd,Female,,Unknown,0,0,1,True,8.1375,Basic,Queenstown
+682,Yes,1st,Male,27.0,Young Adult,0,0,1,True,76.7292,Luxury,Cherbourg
+683,No,3rd,Male,20.0,Young Adult,0,0,1,True,9.225,Basic,Southampton
+684,No,3rd,Male,14.0,Teenager,5,2,8,False,46.9,Luxury,Southampton
+685,No,2nd,Male,60.0,Senior,1,1,3,False,39.0,Premium,Southampton
+686,No,2nd,Male,25.0,Young Adult,1,2,4,False,41.5792,Luxury,Cherbourg
+687,No,3rd,Male,14.0,Teenager,4,1,6,False,39.6875,Premium,Southampton
+688,No,3rd,Male,19.0,Teenager,0,0,1,True,10.1708,Basic,Southampton
+689,No,3rd,Male,18.0,Teenager,0,0,1,True,7.7958,Basic,Southampton
+690,Yes,1st,Female,15.0,Teenager,0,1,2,False,211.3375,Ultra Luxury,Southampton
+691,Yes,1st,Male,31.0,Adult,1,0,2,False,57.0,Luxury,Southampton
+692,Yes,3rd,Female,4.0,Child,0,1,2,False,13.4167,Basic,Cherbourg
+693,Yes,3rd,Male,,Unknown,0,0,1,True,56.4958,Luxury,Southampton
+694,No,3rd,Male,25.0,Young Adult,0,0,1,True,7.225,Economy,Cherbourg
+695,No,1st,Male,60.0,Senior,0,0,1,True,26.55,Premium,Southampton
+696,No,2nd,Male,52.0,Adult,0,0,1,True,13.5,Basic,Southampton
+697,No,3rd,Male,44.0,Adult,0,0,1,True,8.05,Basic,Southampton
+698,Yes,3rd,Female,,Unknown,0,0,1,True,7.7333,Economy,Queenstown
+699,No,1st,Male,49.0,Adult,1,1,3,False,110.8833,Luxury,Cherbourg
+700,No,3rd,Male,42.0,Adult,0,0,1,True,7.65,Economy,Southampton
+701,Yes,1st,Female,18.0,Teenager,1,0,2,False,227.525,Ultra Luxury,Cherbourg
+702,Yes,1st,Male,35.0,Adult,0,0,1,True,26.2875,Premium,Southampton
+703,No,3rd,Female,18.0,Teenager,0,1,2,False,14.4542,Basic,Cherbourg
+704,No,3rd,Male,25.0,Young Adult,0,0,1,True,7.7417,Economy,Queenstown
+705,No,3rd,Male,26.0,Young Adult,1,0,2,False,7.8542,Basic,Southampton
+706,No,2nd,Male,39.0,Adult,0,0,1,True,26.0,Standard,Southampton
+707,Yes,2nd,Female,45.0,Adult,0,0,1,True,13.5,Basic,Southampton
+708,Yes,1st,Male,42.0,Adult,0,0,1,True,26.2875,Premium,Southampton
+709,Yes,1st,Female,22.0,Young Adult,0,0,1,True,151.55,Luxury,Southampton
+710,Yes,3rd,Male,,Unknown,1,1,3,False,15.2458,Basic,Cherbourg
+711,Yes,1st,Female,24.0,Young Adult,0,0,1,True,49.5042,Luxury,Cherbourg
+712,No,1st,Male,,Unknown,0,0,1,True,26.55,Premium,Southampton
+713,Yes,1st,Male,48.0,Adult,1,0,2,False,52.0,Luxury,Southampton
+714,No,3rd,Male,29.0,Young Adult,0,0,1,True,9.4833,Basic,Southampton
+715,No,2nd,Male,52.0,Adult,0,0,1,True,13.0,Basic,Southampton
+716,No,3rd,Male,19.0,Teenager,0,0,1,True,7.65,Economy,Southampton
+717,Yes,1st,Female,38.0,Adult,0,0,1,True,227.525,Ultra Luxury,Cherbourg
+718,Yes,2nd,Female,27.0,Young Adult,0,0,1,True,10.5,Basic,Southampton
+719,No,3rd,Male,,Unknown,0,0,1,True,15.5,Basic,Queenstown
+720,No,3rd,Male,33.0,Adult,0,0,1,True,7.775,Basic,Southampton
+721,Yes,2nd,Female,6.0,Child,0,1,2,False,33.0,Premium,Southampton
+722,No,3rd,Male,17.0,Teenager,1,0,2,False,7.0542,Economy,Southampton
+723,No,2nd,Male,34.0,Adult,0,0,1,True,13.0,Basic,Southampton
+724,No,2nd,Male,50.0,Adult,0,0,1,True,13.0,Basic,Southampton
+725,Yes,1st,Male,27.0,Young Adult,1,0,2,False,53.1,Luxury,Southampton
+726,No,3rd,Male,20.0,Young Adult,0,0,1,True,8.6625,Basic,Southampton
+727,Yes,2nd,Female,30.0,Adult,3,0,4,False,21.0,Standard,Southampton
+728,Yes,3rd,Female,,Unknown,0,0,1,True,7.7375,Economy,Queenstown
+729,No,2nd,Male,25.0,Young Adult,1,0,2,False,26.0,Standard,Southampton
+730,No,3rd,Female,25.0,Young Adult,1,0,2,False,7.925,Basic,Southampton
+731,Yes,1st,Female,29.0,Young Adult,0,0,1,True,211.3375,Ultra Luxury,Southampton
+732,No,3rd,Male,11.0,Child,0,0,1,True,18.7875,Standard,Cherbourg
+733,No,2nd,Male,,Unknown,0,0,1,True,0.0,Economy,Southampton
+734,No,2nd,Male,23.0,Young Adult,0,0,1,True,13.0,Basic,Southampton
+735,No,2nd,Male,23.0,Young Adult,0,0,1,True,13.0,Basic,Southampton
+736,No,3rd,Male,28.5,Young Adult,0,0,1,True,16.1,Standard,Southampton
+737,No,3rd,Female,48.0,Adult,1,3,5,False,34.375,Premium,Southampton
+738,Yes,1st,Male,35.0,Adult,0,0,1,True,512.3292,Ultra Luxury,Cherbourg
+739,No,3rd,Male,,Unknown,0,0,1,True,7.8958,Basic,Southampton
+740,No,3rd,Male,,Unknown,0,0,1,True,7.8958,Basic,Southampton
+741,Yes,1st,Male,,Unknown,0,0,1,True,30.0,Premium,Southampton
+742,No,1st,Male,36.0,Adult,1,0,2,False,78.85,Luxury,Southampton
+743,Yes,1st,Female,21.0,Young Adult,2,2,5,False,262.375,Ultra Luxury,Cherbourg
+744,No,3rd,Male,24.0,Young Adult,1,0,2,False,16.1,Standard,Southampton
+745,Yes,3rd,Male,31.0,Adult,0,0,1,True,7.925,Basic,Southampton
+746,No,1st,Male,70.0,Senior,1,1,3,False,71.0,Luxury,Southampton
+747,No,3rd,Male,16.0,Teenager,1,1,3,False,20.25,Standard,Southampton
+748,Yes,2nd,Female,30.0,Adult,0,0,1,True,13.0,Basic,Southampton
+749,No,1st,Male,19.0,Teenager,1,0,2,False,53.1,Luxury,Southampton
+750,No,3rd,Male,31.0,Adult,0,0,1,True,7.75,Economy,Queenstown
+751,Yes,2nd,Female,4.0,Child,1,1,3,False,23.0,Standard,Southampton
+752,Yes,3rd,Male,6.0,Child,0,1,2,False,12.475,Basic,Southampton
+753,No,3rd,Male,33.0,Adult,0,0,1,True,9.5,Basic,Southampton
+754,No,3rd,Male,23.0,Young Adult,0,0,1,True,7.8958,Basic,Southampton
+755,Yes,2nd,Female,48.0,Adult,1,2,4,False,65.0,Luxury,Southampton
+756,Yes,2nd,Male,0.67,Baby,1,1,3,False,14.5,Basic,Southampton
+757,No,3rd,Male,28.0,Young Adult,0,0,1,True,7.7958,Basic,Southampton
+758,No,2nd,Male,18.0,Teenager,0,0,1,True,11.5,Basic,Southampton
+759,No,3rd,Male,34.0,Adult,0,0,1,True,8.05,Basic,Southampton
+760,Yes,1st,Female,33.0,Adult,0,0,1,True,86.5,Luxury,Southampton
+761,No,3rd,Male,,Unknown,0,0,1,True,14.5,Basic,Southampton
+762,No,3rd,Male,41.0,Adult,0,0,1,True,7.125,Economy,Southampton
+763,Yes,3rd,Male,20.0,Young Adult,0,0,1,True,7.2292,Economy,Cherbourg
+764,Yes,1st,Female,36.0,Adult,1,2,4,False,120.0,Luxury,Southampton
+765,No,3rd,Male,16.0,Teenager,0,0,1,True,7.775,Basic,Southampton
+766,Yes,1st,Female,51.0,Adult,1,0,2,False,77.9583,Luxury,Southampton
+767,No,1st,Male,,Unknown,0,0,1,True,39.6,Premium,Cherbourg
+768,No,3rd,Female,30.5,Adult,0,0,1,True,7.75,Economy,Queenstown
+769,No,3rd,Male,,Unknown,1,0,2,False,24.15,Standard,Queenstown
+770,No,3rd,Male,32.0,Adult,0,0,1,True,8.3625,Basic,Southampton
+771,No,3rd,Male,24.0,Young Adult,0,0,1,True,9.5,Basic,Southampton
+772,No,3rd,Male,48.0,Adult,0,0,1,True,7.8542,Basic,Southampton
+773,No,2nd,Female,57.0,Adult,0,0,1,True,10.5,Basic,Southampton
+774,No,3rd,Male,,Unknown,0,0,1,True,7.225,Economy,Cherbourg
+775,Yes,2nd,Female,54.0,Adult,1,3,5,False,23.0,Standard,Southampton
+776,No,3rd,Male,18.0,Teenager,0,0,1,True,7.75,Economy,Southampton
+777,No,3rd,Male,,Unknown,0,0,1,True,7.75,Economy,Queenstown
+778,Yes,3rd,Female,5.0,Child,0,0,1,True,12.475,Basic,Southampton
+779,No,3rd,Male,,Unknown,0,0,1,True,7.7375,Economy,Queenstown
+780,Yes,1st,Female,43.0,Adult,0,1,2,False,211.3375,Ultra Luxury,Southampton
+781,Yes,3rd,Female,13.0,Teenager,0,0,1,True,7.2292,Economy,Cherbourg
+782,Yes,1st,Female,17.0,Teenager,1,0,2,False,57.0,Luxury,Southampton
+783,No,1st,Male,29.0,Young Adult,0,0,1,True,30.0,Premium,Southampton
+784,No,3rd,Male,,Unknown,1,2,4,False,23.45,Standard,Southampton
+785,No,3rd,Male,25.0,Young Adult,0,0,1,True,7.05,Economy,Southampton
+786,No,3rd,Male,25.0,Young Adult,0,0,1,True,7.25,Economy,Southampton
+787,Yes,3rd,Female,18.0,Teenager,0,0,1,True,7.4958,Economy,Southampton
+788,No,3rd,Male,8.0,Child,4,1,6,False,29.125,Premium,Queenstown
+789,Yes,3rd,Male,1.0,Child,1,2,4,False,20.575,Standard,Southampton
+790,No,1st,Male,46.0,Adult,0,0,1,True,79.2,Luxury,Cherbourg
+791,No,3rd,Male,,Unknown,0,0,1,True,7.75,Economy,Queenstown
+792,No,2nd,Male,16.0,Teenager,0,0,1,True,26.0,Standard,Southampton
+793,No,3rd,Female,,Unknown,8,2,11,False,69.55,Luxury,Southampton
+794,No,1st,Male,,Unknown,0,0,1,True,30.6958,Premium,Cherbourg
+795,No,3rd,Male,25.0,Young Adult,0,0,1,True,7.8958,Basic,Southampton
+796,No,2nd,Male,39.0,Adult,0,0,1,True,13.0,Basic,Southampton
+797,Yes,1st,Female,49.0,Adult,0,0,1,True,25.9292,Standard,Southampton
+798,Yes,3rd,Female,31.0,Adult,0,0,1,True,8.6833,Basic,Southampton
+799,No,3rd,Male,30.0,Adult,0,0,1,True,7.2292,Economy,Cherbourg
+800,No,3rd,Female,30.0,Adult,1,1,3,False,24.15,Standard,Southampton
+801,No,2nd,Male,34.0,Adult,0,0,1,True,13.0,Basic,Southampton
+802,Yes,2nd,Female,31.0,Adult,1,1,3,False,26.25,Premium,Southampton
+803,Yes,1st,Male,11.0,Child,1,2,4,False,120.0,Luxury,Southampton
+804,Yes,3rd,Male,0.42,Baby,0,1,2,False,8.5167,Basic,Cherbourg
+805,Yes,3rd,Male,27.0,Young Adult,0,0,1,True,6.975,Economy,Southampton
+806,No,3rd,Male,31.0,Adult,0,0,1,True,7.775,Basic,Southampton
+807,No,1st,Male,39.0,Adult,0,0,1,True,0.0,Economy,Southampton
+808,No,3rd,Female,18.0,Teenager,0,0,1,True,7.775,Basic,Southampton
+809,No,2nd,Male,39.0,Adult,0,0,1,True,13.0,Basic,Southampton
+810,Yes,1st,Female,33.0,Adult,1,0,2,False,53.1,Luxury,Southampton
+811,No,3rd,Male,26.0,Young Adult,0,0,1,True,7.8875,Basic,Southampton
+812,No,3rd,Male,39.0,Adult,0,0,1,True,24.15,Standard,Southampton
+813,No,2nd,Male,35.0,Adult,0,0,1,True,10.5,Basic,Southampton
+814,No,3rd,Female,6.0,Child,4,2,7,False,31.275,Premium,Southampton
+815,No,3rd,Male,30.5,Adult,0,0,1,True,8.05,Basic,Southampton
+816,No,1st,Male,,Unknown,0,0,1,True,0.0,Economy,Southampton
+817,No,3rd,Female,23.0,Young Adult,0,0,1,True,7.925,Basic,Southampton
+818,No,2nd,Male,31.0,Adult,1,1,3,False,37.0042,Premium,Cherbourg
+819,No,3rd,Male,43.0,Adult,0,0,1,True,6.45,Economy,Southampton
+820,No,3rd,Male,10.0,Child,3,2,6,False,27.9,Premium,Southampton
+821,Yes,1st,Female,52.0,Adult,1,1,3,False,93.5,Luxury,Southampton
+822,Yes,3rd,Male,27.0,Young Adult,0,0,1,True,8.6625,Basic,Southampton
+823,No,1st,Male,38.0,Adult,0,0,1,True,0.0,Economy,Southampton
+824,Yes,3rd,Female,27.0,Young Adult,0,1,2,False,12.475,Basic,Southampton
+825,No,3rd,Male,2.0,Child,4,1,6,False,39.6875,Premium,Southampton
+826,No,3rd,Male,,Unknown,0,0,1,True,6.95,Economy,Queenstown
+827,No,3rd,Male,,Unknown,0,0,1,True,56.4958,Luxury,Southampton
+828,Yes,2nd,Male,1.0,Child,0,2,3,False,37.0042,Premium,Cherbourg
+829,Yes,3rd,Male,,Unknown,0,0,1,True,7.75,Economy,Queenstown
+830,Yes,1st,Female,62.0,Senior,0,0,1,True,80.0,Luxury,
+831,Yes,3rd,Female,15.0,Teenager,1,0,2,False,14.4542,Basic,Cherbourg
+832,Yes,2nd,Male,0.83,Baby,1,1,3,False,18.75,Standard,Southampton
+833,No,3rd,Male,,Unknown,0,0,1,True,7.2292,Economy,Cherbourg
+834,No,3rd,Male,23.0,Young Adult,0,0,1,True,7.8542,Basic,Southampton
+835,No,3rd,Male,18.0,Teenager,0,0,1,True,8.3,Basic,Southampton
+836,Yes,1st,Female,39.0,Adult,1,1,3,False,83.1583,Luxury,Cherbourg
+837,No,3rd,Male,21.0,Young Adult,0,0,1,True,8.6625,Basic,Southampton
+838,No,3rd,Male,,Unknown,0,0,1,True,8.05,Basic,Southampton
+839,Yes,3rd,Male,32.0,Adult,0,0,1,True,56.4958,Luxury,Southampton
+840,Yes,1st,Male,,Unknown,0,0,1,True,29.7,Premium,Cherbourg
+841,No,3rd,Male,20.0,Young Adult,0,0,1,True,7.925,Basic,Southampton
+842,No,2nd,Male,16.0,Teenager,0,0,1,True,10.5,Basic,Southampton
+843,Yes,1st,Female,30.0,Adult,0,0,1,True,31.0,Premium,Cherbourg
+844,No,3rd,Male,34.5,Adult,0,0,1,True,6.4375,Economy,Cherbourg
+845,No,3rd,Male,17.0,Teenager,0,0,1,True,8.6625,Basic,Southampton
+846,No,3rd,Male,42.0,Adult,0,0,1,True,7.55,Economy,Southampton
+847,No,3rd,Male,,Unknown,8,2,11,False,69.55,Luxury,Southampton
+848,No,3rd,Male,35.0,Adult,0,0,1,True,7.8958,Basic,Cherbourg
+849,No,2nd,Male,28.0,Young Adult,0,1,2,False,33.0,Premium,Southampton
+850,Yes,1st,Female,,Unknown,1,0,2,False,89.1042,Luxury,Cherbourg
+851,No,3rd,Male,4.0,Child,4,2,7,False,31.275,Premium,Southampton
+852,No,3rd,Male,74.0,Senior,0,0,1,True,7.775,Basic,Southampton
+853,No,3rd,Female,9.0,Child,1,1,3,False,15.2458,Basic,Cherbourg
+854,Yes,1st,Female,16.0,Teenager,0,1,2,False,39.4,Premium,Southampton
+855,No,2nd,Female,44.0,Adult,1,0,2,False,26.0,Standard,Southampton
+856,Yes,3rd,Female,18.0,Teenager,0,1,2,False,9.35,Basic,Southampton
+857,Yes,1st,Female,45.0,Adult,1,1,3,False,164.8667,Luxury,Southampton
+858,Yes,1st,Male,51.0,Adult,0,0,1,True,26.55,Premium,Southampton
+859,Yes,3rd,Female,24.0,Young Adult,0,3,4,False,19.2583,Standard,Cherbourg
+860,No,3rd,Male,,Unknown,0,0,1,True,7.2292,Economy,Cherbourg
+861,No,3rd,Male,41.0,Adult,2,0,3,False,14.1083,Basic,Southampton
+862,No,2nd,Male,21.0,Young Adult,1,0,2,False,11.5,Basic,Southampton
+863,Yes,1st,Female,48.0,Adult,0,0,1,True,25.9292,Standard,Southampton
+864,No,3rd,Female,,Unknown,8,2,11,False,69.55,Luxury,Southampton
+865,No,2nd,Male,24.0,Young Adult,0,0,1,True,13.0,Basic,Southampton
+866,Yes,2nd,Female,42.0,Adult,0,0,1,True,13.0,Basic,Southampton
+867,Yes,2nd,Female,27.0,Young Adult,1,0,2,False,13.8583,Basic,Cherbourg
+868,No,1st,Male,31.0,Adult,0,0,1,True,50.4958,Luxury,Southampton
+869,No,3rd,Male,,Unknown,0,0,1,True,9.5,Basic,Southampton
+870,Yes,3rd,Male,4.0,Child,1,1,3,False,11.1333,Basic,Southampton
+871,No,3rd,Male,26.0,Young Adult,0,0,1,True,7.8958,Basic,Southampton
+872,Yes,1st,Female,47.0,Adult,1,1,3,False,52.5542,Luxury,Southampton
+873,No,1st,Male,33.0,Adult,0,0,1,True,5.0,Economy,Southampton
+874,No,3rd,Male,47.0,Adult,0,0,1,True,9.0,Basic,Southampton
+875,Yes,2nd,Female,28.0,Young Adult,1,0,2,False,24.0,Standard,Cherbourg
+876,Yes,3rd,Female,15.0,Teenager,0,0,1,True,7.225,Economy,Cherbourg
+877,No,3rd,Male,20.0,Young Adult,0,0,1,True,9.8458,Basic,Southampton
+878,No,3rd,Male,19.0,Teenager,0,0,1,True,7.8958,Basic,Southampton
+879,No,3rd,Male,,Unknown,0,0,1,True,7.8958,Basic,Southampton
+880,Yes,1st,Female,56.0,Adult,0,1,2,False,83.1583,Luxury,Cherbourg
+881,Yes,2nd,Female,25.0,Young Adult,0,1,2,False,26.0,Standard,Southampton
+882,No,3rd,Male,33.0,Adult,0,0,1,True,7.8958,Basic,Southampton
+883,No,3rd,Female,22.0,Young Adult,0,0,1,True,10.5167,Basic,Southampton
+884,No,2nd,Male,28.0,Young Adult,0,0,1,True,10.5,Basic,Southampton
+885,No,3rd,Male,25.0,Young Adult,0,0,1,True,7.05,Economy,Southampton
+886,No,3rd,Female,39.0,Adult,0,5,6,False,29.125,Premium,Queenstown
+887,No,2nd,Male,27.0,Young Adult,0,0,1,True,13.0,Basic,Southampton
+888,Yes,1st,Female,19.0,Teenager,0,0,1,True,30.0,Premium,Southampton
+889,No,3rd,Female,,Unknown,1,2,4,False,23.45,Standard,Southampton
+890,Yes,1st,Male,26.0,Young Adult,0,0,1,True,30.0,Premium,Cherbourg
+891,No,3rd,Male,32.0,Adult,0,0,1,True,7.75,Economy,Queenstown
